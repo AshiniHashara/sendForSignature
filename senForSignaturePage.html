@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Send For Signature Page</title>
+    <link rel="stylesheet" href="sendForSignaturePage.css">
+    <link rel="stylesheet" href="https://unpkg.com/dropzone@5/dist/min/dropzone.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- <link rel="stylesheet" href="../dragAndDrop/dragAndDrop.css"> -->
+</head>
+<body>
+    <header>
+        <h2>SigNEX<span>/ Send for Signature</span></h2>
+    </header>
+    <main>
+        <div class="mainColumn">
+            <div class="firstColum">
+                <div class="aiSuggestion">
+                    <div class="ai">
+                        <img src="ai-assistant.png" class="icon" alt="aiIcon">
+                        <p>Recently added signers</p>
+                    </div>
+                        <div class="aiDiv">
+                            <button class="primary">Add Sooraj</button>
+                            <button class="secondary"><i class="fa-solid fa-xmark"></i></button>
+                        </div>
+                    </div>
+                <section class="card">
+                    <div class="header-component">
+                        <div class="header">
+                            <i class="fa-solid fa-users"></i>
+                            <h3>Recipients</h3>
+                        </div>
+                        
+                            <button class="addButton"><i class="fa-solid fa-circle-plus"></i> <p>Add</p></button>
+                        
+                    </div>
+                    <div>
+                        <label>Email</label>
+                    <input type="text" placeholder="ex:-example.mail.com">
+                    </div>
+
+                    <div class="signerList">
+                        <div class="signer">
+                            <div class="signer-name">
+                            <div class="avatar"></div>
+                            <span>Yasara<br><small>Last signed: 3 days ago</small></span>
+                            </div>
+                            <div class="signer-options">
+                            <div class="stepper-control">
+                                <span id="number-display" class="number-circle">1</span>
+                                <div class="stepper-arrows">
+                                    <button id="up-arrow" class="arrow up" aria-label="Increase value">&#9650;</button>
+                                    <button id="down-arrow" class="arrow down" aria-label="Decrease value">&#9660;</button>
+                                </div>
+                            </div>
+                            <select name="roles" id="roles" class="dropdown">
+                                <option value="volvo"><span class="mdi mdi-file-account"></span>Signer</option>
+                                <option value="saab"><span class="mdi mdi-file-check"></span>Approver</option>
+                            </select>
+                            <i class="fa-regular fa-message"></i>
+                            <i class="fa-regular fa-circle-xmark"></i>
+                            <button class="remove"></button>
+                            </div>
+                        </div>
+                        <div class="signer">
+                            <div class="signer-name">
+                            <div class="avatar"></div>
+                            <span>Randil<br><small>Est.response time : 3 hrs</small></span>
+                            </div>
+                            <div class="signer-options">
+                            <div class="stepper-control">
+                                <span id="number-display" class="number-circle">1</span>
+                                <div class="stepper-arrows">
+                                    <button id="up-arrow" class="arrow up" aria-label="Increase value">&#9650;</button>
+                                    <button id="down-arrow" class="arrow down" aria-label="Decrease value">&#9660;</button>
+                                </div>
+                            </div>
+                            <select name="roles" id="roles" class="dropdown">
+                                <option value="Signer">Signer</option>
+                                <option value="Approver">Approver</option>
+                            </select>
+                            <i class="fa-regular fa-message"></i>
+                            <i class="fa-regular fa-circle-xmark"></i>
+                            <button class="remove"></button>
+                            </div>
+                        </div>
+                        <button class="addSigner">+ Add Signers</button>
+                    </div>
+                    <div class="reciptent">
+                    <h4>CC Recipients</h4>
+                     <button>Show CC</button>
+                    </div>
+                   
+                    <div class="ccList">                
+                        <div class="signer">
+                            <div class="avatar"></div>
+                            <span>John<br><small>Est.response time : 3 hrs</small></span>
+                            <button class="remove"></button>
+                        </div>
+                        
+                        <button class="addSigner">+ Add Signers</button>
+                    </div>
+                    <div class="signerAction">
+                       <button class="addButton"><i class="fa-solid fa-user-plus"></i></i> <p>Add Me</p></button>
+                       <button class="addButton"><i class="fa-solid fa-users-gear"></i></i></i> <p>Add Group</p></button>
+                    </div>
+                </section>
+
+                <div class="uploadContainer">
+
+                    <h4>Document</h4>
+                    
+                    <form action="/upload" class="dropzone" id="myDropzone">
+                        <img src="upload.png" alt="Upload Icon" style="width: 32px; height: 32px; display: block; margin: 0 auto 10px;">
+    
+                    </form>    
+
+                    <button id="removeAllBtn" style="display:none;">Remove All</button>
+                    
+                    <div id="previewContainer"></div>
+                </div>       
+
+                <section class="card">
+                    <h3>Title & Message</h3>
+                    <label>Document title</label>
+                    <input type="text" placeholder="NDA-AuthNEX-Aug 2025">
+                    <label>Message</label>
+                    <textarea placeholder="Enter message..."></textarea>
+                    <div class="aiSuggestion">
+                        <p>AI Suggestion: "Please review and sign the attached (Document_Name) by (Due_Date). Thank you,(Recipient_Name)."</p>
+                        <div class="aiDiv">
+                            <button class="primary">Add</button>                    
+                        </div>
+                    </div>
+                </section>
+            </div>
+            <div class="secondColum">
+                <!-- <div class="templateStoreButton"> -->
+                    
+                    <button class="templateStoreButton">
+                        <div class="template">
+                        <img src="template.png" class="icon" alt="templateIcon">
+                        Template store
+                        </div>
+                        <div class="openIcon">
+                        <img src="open.png" class="icon" alt="openIcon">
+                        </div>
+                    </button>
+                    
+                <!-- </div> -->
+                <div class="options">
+                    <h3>Options</h3>
+                    <label class="switchLabel">Password Protect
+                        <input type="checkbox" class="switchInput">
+                        <span class="switchSlider"></span>
+                    </label>
+
+                    <label class="switchLabel">Lock after Completion
+                        <input type="checkbox" class="switchInput">
+                        <span class="switchSlider"></span>
+                    </label>
+
+                    <label class="switchLabel">E-Signature required
+                        <input type="checkbox" class="switchInput">
+                        <span class="switchSlider"></span>
+                    </label>
+
+                    <label class="switchLabel">Allow download
+                        <input type="checkbox" class="switchInput">
+                        <span class="switchSlider"></span>
+                    </label>
+
+                    <label class="switchLabel">Allow comments
+                        <input type="checkbox" class="switchInput">
+                        <span class="switchSlider"></span>
+                    </label>
+
+                    <label class="switchLabel">Save as template
+                        <input type="checkbox" class="switchInput">
+                        <span class="switchSlider"></span>
+                    </label>
+                </div>
+
+                <div class="tags">
+                    <div class="textBox">
+                    <img src="tag.png" class="icon" alt="tagIcon">
+                    <h3 class="subTopic">Tags</h3>
+                    </div>
+                    <div class="textBox">
+                    <input type="text" class="searchTag" placeholder="Search Tags">
+                    <button>
+                        <img src="search.png" class="icon" alt="search">
+                    </button>
+                    </div>
+                </div>
+
+                <div class="insights">
+                    <h3>AI Insights</h3>
+                    <div class="insightsBtn">
+                       <div class="info-card next-steps">
+    <div class="card-header">
+        <i class="fa-solid fa-circle-plus"></i> 
+        <h4>Next Steps</h4>
+    </div>
+    <p class="card-body-text">
+        2 recipients added, document ready for final review.
+    </p>
+    <button class="card-button primary">Review Document</button>
+</div>
+
+<div class="info-card risk-alert">
+    <div class="card-header">
+        <i class="fa-solid fa-triangle-exclamation"></i> 
+        <h4>Risk Alert</h4>
+    </div>
+    <p class="card-body-text">
+        Unusual access location detected in previous contracts.
+    </p>
+    <button class="card-button danger">Enable Anomaly Alerts</button>
+</div>
+
+<div class="info-card workflow-efficiency">
+    <div class="card-header">
+        <i class="fa-solid fa-chart-line"></i> 
+        <h4>Workflow Efficiency</h4>
+    </div>
+    <p class="card-body-text">
+        Avg. completion time: 3h 12m (20% faster this month).
+    </p>
+    <button class="card-button success">View Analytics</button>
+</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>    
+    <script src="https://unpkg.com/dropzone@5/dist/min/dropzone.min.js"></script>
+    <script src="sendForSignaturePage.js"></script>
+    
+    
+</body>
+</html>
